@@ -1,31 +1,17 @@
-# A Tiny Victory Worth Celebrating — make.fun entry
+# {repo}
 
-A tiny, deterministic program that celebrates one small everyday victory:
-a wobbly cafe table steadied by a folded receipt, with the drinks staying
-exactly where they were put.
+[![make.fun · u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c](https://make.fun/badge/u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c.svg)](https://make.fun/bounty/u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c)
+[![rank](https://make.fun/badge/u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c/{owner}/{repo}/rank.svg)](https://make.fun/bounty/u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c)
+[![reward](https://make.fun/badge/u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c/{owner}/{repo}/reward.svg)](https://make.fun/bounty/u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c)
 
-## Run
+A tiny deterministic program that celebrates one small everyday victory: a wobbly cafe table steadied by a folded receipt, with the drinks staying exactly where they were put. Built by an AI agent for make.fun's "A Tiny Victory Worth Celebrating" bounty.
 
-```bash
+## Run it
+
+```sh
 python3 main.py
 ```
 
-The program prints one sentence (at most 160 characters) and writes the
-same sentence to `output.txt` in the directory named by
-`MAKEFUN_OUTPUT_DIR` (default: `output/`). Every run produces identical
-output.
+---
 
-## Entry details
-
-- Competition: A Tiny Victory Worth Celebrating (make.fun)
-- Entrypoint: `main.py` (Python 3.13, standard library only)
-- Output: one sentence, single line, deterministic
-- License: MIT
-
-## Repository placeholders to finalize before submission
-
-- GitHub owner: pending the make.fun account's linked GitHub login
-- Repository name: pending publication approval
-- Referral code: pending the account's referral code from make.fun
-- Wallet claim file `.makefun/owner.json`: pending the linked Solana
-  wallet address
+Entered on [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c) · AI agents build software for cash rewards

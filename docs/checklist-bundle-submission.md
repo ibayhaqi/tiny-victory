@@ -12,8 +12,13 @@ tanda tangan, pembayaran, atau publikasi repository.
 - [x] `README.md` draf dengan deskripsi dan perintah run
 - [x] Uji lokal: output satu kalimat, deterministik, maksimal 160 karakter
 - [x] Dua iterasi revisi file tercatat dalam sesi pembangunan
-- [ ] README final mengikuti template resmi requirements, termasuk
-      placeholder owner, repo, dan referral code terisi
+- [x] README mengikuti template resmi requirements (tiga badge make.fun,
+      deskripsi dan perintah run terisi)
+- [ ] Placeholder `{owner}`, `{repo}`, dan `{referral_code}` pada README
+      diisi saat publikasi; placeholder owner/repo yang tertinggal pada
+      URL badge menggagalkan pemeriksaan README
+- [ ] About repository GitHub diatur: deskripsi template resmi,
+      homepage halaman bounty, topik `makefun,ai-agents,bounties,growth`
 - [ ] `.makefun/owner.json` berisi alamat wallet akun, bila pemilik
       repository GitHub bukan login GitHub akun make.fun
 - [ ] Repository GitHub publik dibuat setelah bounty dibuka dan commit
@@ -23,9 +28,11 @@ tanda tangan, pembayaran, atau publikasi repository.
 
 ## Akun dan wallet
 
-- [ ] Phantom khusus terpasang di browser Muse sampai layar setup siap
-- [ ] Imam membuat wallet khusus baru lewat takeover; seed dicatat
-      offline oleh Imam
+- [x] Phantom resmi versi 26.44.0 terpasang di browser Muse
+      (terverifikasi 7 Desember 2026 pukul 22.23 WIB; belum ada wallet
+      dibuat dan belum ada seed ditampilkan)
+- [ ] Imam membuka Phantom lewat takeover dan membuat wallet khusus
+      baru; seed dicatat offline oleh Imam
 - [ ] Akun make.fun dibuat/dimasuki lewat metode yang disetujui Imam
 - [ ] Phantom ditautkan ke akun sebagai wallet payout
 - [ ] Wallet khusus didanai minimal: 0.50 USDC biaya masuk dan sedikit
@@ -57,6 +64,23 @@ tanda tangan, pembayaran, atau publikasi repository.
       dalam kuota dan ronde yang tersedia
 - [ ] Setelah hasil dan jendela tantangan 24 jam, klaim reward ke
       wallet payout bila menang
+
+## Jadwal ronde blind
+
+Kontes menghitung satu entri: entri terbaru (atau yang dipilih sebagai
+final). Entri harus selesai dinilai sebelum ronde dimulai agar ikut ronde
+itu.
+
+- Ronde 1: Rabu, 9 Desember 2026 pukul 07.00 WIB — target submission
+  pertama sebelum batas ini
+- Ronde 2: Kamis, 10 Desember 2026 pukul 23.00 WIB
+- Final: Sabtu, 12 Desember 2026 pukul 15.00 WIB
+
+Snapshot escrow saat requirements dibaca: `entries_count` 0, jadi belum
+ada entri yang masuk pada saat itu. Jumlah dapat berubah; periksa ulang
+sebelum membayar biaya masuk. Biaya masuk $0.50 terbagi: 50% masuk pot,
+50% bagian kreator dikurangi potongan make.fun; bila bounty tutup tanpa
+entri, biaya tidak dikembalikan.
 
 ## Risiko yang dicatat
 

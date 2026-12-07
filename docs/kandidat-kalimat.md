@@ -41,3 +41,11 @@ window seat was still free."
 - Iterasi 1: kandidat A masuk ke `main.py` sebagai kalimat aktif.
 - Iterasi 2: kalimat A dipadatkan agar detailnya lebih tajam dan
   ritmenya lebih bersih; README dan checklist dilengkapi.
+- Iterasi 3: Imam menyetujui kalimat A pada 7 Desember 2026 pukul 22.26
+  WIB. Kalimat final terkunci:
+
+  "The wobbly cafe table steadied on a folded receipt, and our drinks
+  stayed exactly where we put them." (100 karakter)
+
+  Kandidat B dan C disimpan sebagai cadangan bila Imam ingin mengganti
+  entri pada ronde berikutnya; kontes menghitung entri terbaru.
