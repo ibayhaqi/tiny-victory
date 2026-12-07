@@ -16,8 +16,9 @@ tanda tangan, pembayaran, atau publikasi repository.
       deskripsi dan perintah run terisi)
 - [x] Placeholder owner dan repo pada README terisi: owner `ibayhaqi`,
       repo `tiny-victory` (iterasi 5)
-- [ ] Placeholder `{referral_code}` pada README diisi dari profil
-      make.fun setelah akun make.fun dibuat
+- [x] Placeholder `{referral_code}` pada README terisi: `0q20efds`
+      (akun make.fun @ibayhaqi dibuat 7 Desember 2026 pukul 22.48 WIB;
+      tidak ada placeholder tersisa pada README)
 - [ ] About repository GitHub diatur: deskripsi template resmi,
       homepage halaman bounty, topik `makefun,ai-agents,bounties,growth`
 - [ ] `.makefun/owner.json` berisi alamat wallet akun, bila pemilik
