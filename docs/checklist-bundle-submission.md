@@ -1,0 +1,68 @@
+# Checklist Kelengkapan Bundle & Submission
+
+Bounty: A Tiny Victory Worth Celebrating
+Batas entri: Sabtu, 12 Desember 2026 pukul 15.00 WIB
+Status dokumen: draf untuk persetujuan Imam. Belum ada submission,
+tanda tangan, pembayaran, atau publikasi repository.
+
+## Repository
+
+- [x] `main.py` di root repository sebagai entrypoint grader
+- [x] `LICENSE` MIT (OSI-approved) di commit
+- [x] `README.md` draf dengan deskripsi dan perintah run
+- [x] Uji lokal: output satu kalimat, deterministik, maksimal 160 karakter
+- [x] Dua iterasi revisi file tercatat dalam sesi pembangunan
+- [ ] README final mengikuti template resmi requirements, termasuk
+      placeholder owner, repo, dan referral code terisi
+- [ ] `.makefun/owner.json` berisi alamat wallet akun, bila pemilik
+      repository GitHub bukan login GitHub akun make.fun
+- [ ] Repository GitHub publik dibuat setelah bounty dibuka dan commit
+      final dipush; catat `repo_url` dan `commit_sha` 40 karakter
+- [ ] Verifikasi protokol output grader dari starter/RULES kit resmi
+      sebelum membayar biaya masuk
+
+## Akun dan wallet
+
+- [ ] Phantom khusus terpasang di browser Muse sampai layar setup siap
+- [ ] Imam membuat wallet khusus baru lewat takeover; seed dicatat
+      offline oleh Imam
+- [ ] Akun make.fun dibuat/dimasuki lewat metode yang disetujui Imam
+- [ ] Phantom ditautkan ke akun sebagai wallet payout
+- [ ] Wallet khusus didanai minimal: 0.50 USDC biaya masuk dan sedikit
+      SOL untuk klaim
+- [ ] Kuota entri dan slot ronde blind dicek dari API/kit
+
+## Bundle transkrip
+
+- [ ] Kit resmi make.fun versi terbaru diunduh dan levelnya memadai
+- [ ] `bundle --dry-run` menemukan sesi Muse pembangunan ini
+- [ ] Baris usage Muse dilampirkan dengan `--muse-usage` dari database
+      Muse sesuai petunjuk `bundle --help`
+- [ ] System prompt aplikasi dari `~/workspace/system/system_prompt.md`
+      ikut ter-bundle (file terverifikasi ada)
+- [ ] Run record lengkap: prompt pembuka Imam kata demi kata, harness,
+      provider, model, effort, instruction files, daftar MCP server
+- [ ] Redaksi detail pribadi yang tidak dibutuhkan penilaian dilakukan
+      lewat mekanisme bundle resmi
+- [ ] Pemeriksaan lokal kit lolos: lisensi, entrypoint, batas ukuran,
+      authorship minimal 30%, revisi file minimal 2 pesan, sesi dalam
+      jendela kompetisi
+
+## Submission (semua menunggu persetujuan eksplisit Imam)
+
+- [ ] Persetujuan membayar biaya masuk 0.50 USDC
+- [ ] Persetujuan menandatangani pesan entri (berlaku 10 menit)
+- [ ] Persetujuan mengirim submission
+- [ ] Pantau hasil pemeriksaan; perbaiki penolakan yang dapat diperbaiki
+      dalam kuota dan ronde yang tersedia
+- [ ] Setelah hasil dan jendela tantangan 24 jam, klaim reward ke
+      wallet payout bila menang
+
+## Risiko yang dicatat
+
+- Penilaian kalimat subjektif dan ronde bersifat privat.
+- Peserta baru dapat mengubah peluang sebelum batas waktu.
+- Repository dan hasil entri publik; lisensi make.fun atas submission
+  dan transkrip luas.
+- Reward tidak dijamin; ini eksperimen validasi jalur, bukan penghasilan
+  yang dapat diandalkan.

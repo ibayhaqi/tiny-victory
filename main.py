@@ -9,8 +9,8 @@ run emits the same single sentence.
 import os
 
 SENTENCE = (
-    "The wobbly table stopped wobbling once I folded a receipt under "
-    "its leg, and dinner stayed exactly where it belonged."
+    "The wobbly cafe table steadied on a folded receipt, and our "
+    "drinks stayed exactly where we put them."
 )
 
 MAX_CHARS = 160
