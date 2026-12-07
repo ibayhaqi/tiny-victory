@@ -49,3 +49,11 @@ window seat was still free."
 
   Kandidat B dan C disimpan sebagai cadangan bila Imam ingin mengganti
   entri pada ronde berikutnya; kontes menghitung entri terbaru.
+
+## Maturation pass (2026-12-08, before round 1)
+
+Critique of the submitted sentence A against the judge criteria (truly small/everyday; cheer earned by a specific detail; clean one sentence; warmth anyone could share at a family dinner): the folded-receipt detail is strong and specific, but the payoff "our drinks stayed exactly where we put them" is slightly flat — it states the result without a human beat. Candidate D keeps the same victory and gives it a warmer, more shareable payoff:
+
+- **D (99 chars):** "The wobbly cafe table steadied on a folded receipt, and for once nobody had to hold their cup."
+
+D trades the drinks-stayed-put observation for a small social relief (hands free, conversation uninterrupted), which reads warmer at a family dinner and keeps the same earned detail. If round 1 ranks A outside the top 3, propose D (ahead of B and C) for the round 2 revision; any revision still needs Imam's approval before submission.
