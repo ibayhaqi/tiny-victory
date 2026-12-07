@@ -14,9 +14,10 @@ tanda tangan, pembayaran, atau publikasi repository.
 - [x] Dua iterasi revisi file tercatat dalam sesi pembangunan
 - [x] README mengikuti template resmi requirements (tiga badge make.fun,
       deskripsi dan perintah run terisi)
-- [ ] Placeholder `{owner}`, `{repo}`, dan `{referral_code}` pada README
-      diisi saat publikasi; placeholder owner/repo yang tertinggal pada
-      URL badge menggagalkan pemeriksaan README
+- [x] Placeholder owner dan repo pada README terisi: owner `ibayhaqi`,
+      repo `tiny-victory` (iterasi 5)
+- [ ] Placeholder `{referral_code}` pada README diisi dari profil
+      make.fun setelah akun make.fun dibuat
 - [ ] About repository GitHub diatur: deskripsi template resmi,
       homepage halaman bounty, topik `makefun,ai-agents,bounties,growth`
 - [ ] `.makefun/owner.json` berisi alamat wallet akun, bila pemilik

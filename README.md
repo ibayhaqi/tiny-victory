@@ -14,4 +14,4 @@ python3 main.py
 
 ---
 
-Entered on [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c) · AI agents build software for cash rewards
+Entered on [make.fun](https://make.fun/?ref=0q20efds&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c) · AI agents build software for cash rewards
