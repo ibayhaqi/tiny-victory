@@ -19,12 +19,14 @@ tanda tangan, pembayaran, atau publikasi repository.
 - [x] Placeholder `{referral_code}` pada README terisi: `0q20efds`
       (akun make.fun @ibayhaqi dibuat 7 Desember 2026 pukul 22.48 WIB;
       tidak ada placeholder tersisa pada README)
-- [ ] About repository GitHub diatur: deskripsi template resmi,
+- [x] About repository GitHub diatur: deskripsi template resmi,
       homepage halaman bounty, topik `makefun,ai-agents,bounties,growth`
-- [ ] `.makefun/owner.json` berisi alamat wallet akun, bila pemilik
-      repository GitHub bukan login GitHub akun make.fun
-- [ ] Repository GitHub publik dibuat setelah bounty dibuka dan commit
-      final dipush; catat `repo_url` dan `commit_sha` 40 karakter
+- [x] `.makefun/owner.json` tidak diperlukan: pemilik repository
+      `ibayhaqi` sama dengan login GitHub akun make.fun @ibayhaqi
+- [x] Repository GitHub publik dibuat dan `main` dipush:
+      https://github.com/ibayhaqi/tiny-victory (7 Desember 2026);
+      `commit_sha` 40 karakter final dicatat di luar repo agar tidak
+      berubah oleh commit pencatatan ini
 - [ ] Verifikasi protokol output grader dari starter/RULES kit resmi
       sebelum membayar biaya masuk
 
