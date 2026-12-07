@@ -20,7 +20,7 @@ Kalimat final yang disetujui Imam pada 7 Desember 2026:
   menulis: satu kalimat, satu baris, berakhiran titik, dan tidak lebih
   dari 160 karakter.
 - **Keluaran ganda.** Kalimat dicetak ke stdout dan ditulis ke
-  `output.txt` di direktori `MAKEFUN_OUTPUT_DIR` (bawaan `output/`)
+  `entry.txt` di direktori `MAKEFUN_OUTPUT_DIR` (bawaan `output/`)
   dengan mode berkas 0644 agar dapat dibaca grader.
 - **Detail spesifik, bukan slogan.** Meja kafe yang goyah, struk yang
   dilipat, dan minuman yang tetap di tempatnya memberi momen kecil yang

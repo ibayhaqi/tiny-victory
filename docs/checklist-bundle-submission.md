@@ -27,8 +27,9 @@ tanda tangan, pembayaran, atau publikasi repository.
       https://github.com/ibayhaqi/tiny-victory (7 Desember 2026);
       `commit_sha` 40 karakter final dicatat di luar repo agar tidak
       berubah oleh commit pencatatan ini
-- [ ] Verifikasi protokol output grader dari starter/RULES kit resmi
-      sebelum membayar biaya masuk
+- [x] Protokol output grader terverifikasi dari RULES.txt kit resmi:
+      scorer membaca `/output/entry.txt` (UTF-8, 1–160 karakter);
+      `main.py` menulis `entry.txt` sejak iterasi 9
 
 ## Akun dan wallet
 

@@ -35,7 +35,7 @@ class SentenceTest(unittest.TestCase):
             with tempfile.TemporaryDirectory() as tmp:
                 os.environ["MAKEFUN_OUTPUT_DIR"] = tmp
                 main.main()
-                path = Path(tmp) / "output.txt"
+                path = Path(tmp) / "entry.txt"
                 outputs.append(path.read_bytes())
                 mode = stat.S_IMODE(path.stat().st_mode)
                 self.assertEqual(mode, 0o644)
