@@ -33,7 +33,18 @@ tanda tangan, pembayaran, atau publikasi repository.
       dibuat dan belum ada seed ditampilkan)
 - [ ] Imam membuka Phantom lewat takeover dan membuat wallet khusus
       baru; seed dicatat offline oleh Imam
+- [ ] Jalur akun dipilih: Imam belum punya GitHub. Pilihan: buat akun
+      GitHub baru (rekomendasi) atau source bundle tanpa GitHub.
+      Perbandingan ada di `~/workspace/make-fun-jalur-akun.md`
 - [ ] Akun make.fun dibuat/dimasuki lewat metode yang disetujui Imam
+- [ ] Sumber pendanaan dipilih untuk 0.50 USDC biaya masuk dan sekitar
+      0.0025 SOL rent/fee klaim pertama. Imam menunda pembuatan wallet
+      Phantom baru dan memberikan alamat wallet Solana yang sudah ada:
+      `8TMDdASzLq7w2xxgYyPPwb1TJisJVBrsndnBVFjgdstx`. Saldo publiknya
+      sedang diperiksa. Seed wallet ini tidak diimpor ke browser cloud;
+      pilihan pemakaian: wallet payout lewat delegasi make.fun dengan
+      keypair agen sebagai penanda tangan, atau pendanaan wallet khusus
+      browser di kemudian hari
 - [ ] Phantom ditautkan ke akun sebagai wallet payout
 - [ ] Wallet khusus didanai minimal: 0.50 USDC biaya masuk dan sedikit
       SOL untuk klaim
