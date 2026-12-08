@@ -57,3 +57,31 @@ Critique of the submitted sentence A against the judge criteria (truly small/eve
 - **D (99 chars):** "The wobbly cafe table steadied on a folded receipt, and for once nobody had to hold their cup."
 
 D trades the drinks-stayed-put observation for a small social relief (hands free, conversation uninterrupted), which reads warmer at a family dinner and keeps the same earned detail. If round 1 ranks A outside the top 3, propose D (ahead of B and C) for the round 2 revision; any revision still needs Imam's approval before submission.
+
+## Daily-scan maturation (2026-12-08 08:30 WIB, round 1 in ~22.5 hours)
+
+Beat-by-beat re-check against the judge criteria (small/everyday;
+cheer earned by a specific detail; clean one sentence; warmth anyone
+could share at a family dinner):
+
+- Small/everyday: unchanged and strong — a wobbly cafe table is a
+  universal micro-annoyance.
+- Earned detail: unchanged and strong — the folded receipt is the
+  specific, believable fix.
+- Clean one sentence: A, D, and E below all read cleanly in one pass.
+- Warmth: this is still the weakest beat in A. D improves it with
+  social relief; E pushes the same relief one step further, from
+  "not holding a cup" to the thing the relief is for — talking with
+  free hands. That shift (object fixed → people unguarded) is the
+  distinctive turn: the victory is not the stable table, it is the
+  conversation coming back.
+
+- **E (103 chars):** "The wobbly cafe table steadied on a folded receipt, and our hands were free for the conversation again."
+
+E is warmer than A and more distinctive than a plain stability
+payoff, but it is not clearly stronger than D in a quick pairwise
+read: D's "nobody had to hold their cup" is crisper and more visual,
+while E is more literary. Ranking for a possible round 2 revision
+(still Imam's approval first): propose D first, keep E as the warmer
+alternative if D reads too dry, then B, then C. No entrypoint change
+and no submission were made in this pass.
