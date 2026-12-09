@@ -118,3 +118,24 @@ Penilaian: kita di tempat berbayar terakhir; jarak ke #4 nyaman (~139k) tetapi
 entri baru @lufiaq di ronde 2 adalah risiko nyata. D/F secara jujur lebih kuat
 di kriteria 3+5 tanpa mengorbankan 1+2+4. Rekomendasi: ajukan revisi D (atau F
 bila Imam lebih suka kehangatan) sebelum ronde 2.
+
+## Revisi D disetujui dan dibangun — 9 Des 2026
+
+Imam menyetujui revisi kandidat D pada 2026-12-09 08:44 WIB
+("Setujui revisi kandidat D"). Alasan: ronde 1 menempatkan kalimat A di
+peringkat 3/5 (skor 487339) — tempat berbayar terakhir, dengan bayaran
+yang berhenti di benda ("our drinks stayed exactly where we put them").
+Kalimat D mempertahankan detail struk lipat yang sudah terbukti kuat,
+tetapi memindahkan bayarannya ke orang: "nobody had to hold their cup"
+adalah kelegaan sosial kecil yang lebih hangat dan lebih mudah
+dibagikan, dan "for once" memberi rasa perayaan kecil yang diminta
+brief.
+
+Kalimat aktif baru di `main.py` (94 karakter, satu kalimat):
+
+"The wobbly cafe table steadied on a folded receipt, and for once nobody had to hold their cup."
+
+Status: build selesai dan teruji lokal (7 test lulus, `entry.txt`
+persis kalimat D); bundle dan submit revisi dilakukan setelah build
+ini, terhitung mulai ronde 2 (Kamis 10 Des 2026 23:00 WIB). Kandidat
+F, E, B, dan C tetap disimpan sebagai cadangan.

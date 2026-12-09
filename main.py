@@ -9,20 +9,27 @@ run emits the same single sentence.
 import os
 
 SENTENCE = (
-    "The wobbly cafe table steadied on a folded receipt, and our "
-    "drinks stayed exactly where we put them."
+    "The wobbly cafe table steadied on a folded receipt, and for once "
+    "nobody had to hold their cup."
 )
 
 MAX_CHARS = 160
 
 
 def validate(sentence: str) -> None:
+    if not sentence or not sentence.strip():
+        raise ValueError("sentence must not be empty")
+    if sentence != sentence.strip():
+        raise ValueError("sentence must not have leading or trailing whitespace")
     if len(sentence) > MAX_CHARS:
         raise ValueError(f"sentence is {len(sentence)} chars, max {MAX_CHARS}")
-    if sentence.count(".") != 1 or not sentence.endswith("."):
-        raise ValueError("sentence must be exactly one sentence ending in '.'")
-    if "\n" in sentence:
+    if any(char in sentence for char in ("\n", "\r", "\t")):
         raise ValueError("sentence must be a single line")
+    if "  " in sentence:
+        raise ValueError("sentence must not contain consecutive spaces")
+    terminators = sum(sentence.count(mark) for mark in (".", "!", "?"))
+    if terminators != 1 or not sentence.endswith("."):
+        raise ValueError("sentence must be exactly one sentence ending in '.'")
 
 
 def main() -> None:

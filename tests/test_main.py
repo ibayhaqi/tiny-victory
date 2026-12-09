@@ -13,7 +13,17 @@ main = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(main)
 
 
+EXPECTED_SENTENCE = (
+    "The wobbly cafe table steadied on a folded receipt, and for once "
+    "nobody had to hold their cup."
+)
+
+
 class SentenceTest(unittest.TestCase):
+    def test_sentence_is_revision_d(self):
+        self.assertEqual(main.SENTENCE, EXPECTED_SENTENCE)
+        self.assertEqual(len(main.SENTENCE), 94)
+
     def test_sentence_within_limit(self):
         self.assertLessEqual(len(main.SENTENCE), main.MAX_CHARS)
 
@@ -28,6 +38,25 @@ class SentenceTest(unittest.TestCase):
     def test_validate_rejects_long_sentence(self):
         with self.assertRaises(ValueError):
             main.validate("x" * (main.MAX_CHARS + 1) + ".")
+
+    def test_validate_rejects_broken_variants(self):
+        broken = [
+            "",
+            "   ",
+            "One sentence. Another sentence.",
+            "No final period",
+            "What a victory?",
+            "What a victory!.",
+            " Leading space.",
+            "Trailing space. ",
+            "Two  spaces.",
+            "Line one.\nLine two.",
+            "Tab\tinside.",
+        ]
+        for variant in broken:
+            with self.subTest(variant=variant):
+                with self.assertRaises(ValueError):
+                    main.validate(variant)
 
     def test_output_file_is_deterministic_and_readable(self):
         outputs = []
