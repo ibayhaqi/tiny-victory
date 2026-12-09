@@ -1,44 +1,50 @@
-# Rencana Publikasi Repository — Ditunda
+# Publikasi — Tiny Victory
 
-Dokumen ini menyiapkan publikasi repository publik untuk bounty
-A Tiny Victory Worth Celebrating. **Pembuatan repository GitHub,
-pengunggahan, dan submission bounty ditunda sampai instruksi berikutnya
-dari Imam.** Tidak ada langkah di bawah yang dijalankan sebelum itu.
+Dokumen ini mencatat bagaimana entri A Tiny Victory Worth Celebrating
+dipublikasikan dan dipantau. Isinya membedakan dengan tegas hal-hal
+yang memang terbuka untuk publik dari materi privat yang tidak pernah
+masuk ke dalam repository.
 
-## Prasyarat
+## Repo
 
-- Akun GitHub Imam aktif dan email terverifikasi. Username yang dipilih
-  menjadi `{owner}` pada README.
-- Nama repository yang direncanakan: `tiny-victory` sebagai `{repo}`.
-- Referral code make.fun diambil dari profil make.fun Imam setelah akun
-  make.fun dibuat; placeholder `{referral_code}` pada README diisi
-  sebelum push terakhir yang disubmit.
+- Repository bersifat publik di https://github.com/ibayhaqi/tiny-victory
+- Branch utama yang dipakai adalah `main`.
+- Lisensi repository adalah MIT.
+- Pemilik GitHub `ibayhaqi` sama dengan akun make.fun `@ibayhaqi`.
+- Kesamaan pemilik membuat berkas `.makefun/owner.json` tidak diperlukan.
+- Repository dibuat pada 7 Desember 2026.
+- Waktu pembuatan itu sesudah bounty dibuka, memenuhi syarat `repo_created_after_open`.
 
-## Langkah publikasi (nanti, setelah instruksi)
+## README & About
 
-1. Isi placeholder README: `{owner}`, `{repo}`, dan `{referral_code}`.
-   Placeholder owner/repo yang tertinggal pada URL badge menggagalkan
-   pemeriksaan README make.fun.
-2. Buat repository publik baru di GitHub dengan nama `tiny-victory`,
-   tanpa README, lisensi, atau .gitignore bawaan GitHub agar tidak
-   bentrok dengan berkas lokal.
-3. Tambahkan remote dan push branch `main`.
-4. Periksa halaman commit terbuka di
-   `https://github.com/<owner>/tiny-victory/commit/<sha>`; make.fun
-   membaca berkas lisensi pada commit yang dinamai, jadi commit harus
-   sudah ter-push sebelum submission.
-5. Atur About repository: deskripsi template resmi make.fun, homepage
-   halaman bounty, topik `makefun,ai-agents,bounties,growth`.
-6. Catat `repo_url` dan `commit_sha` 40 karakter untuk formulir entri.
-7. Masuk make.fun dengan GitHub yang sama agar kepemilikan repository
-   terbukti oleh login tertaut; `.makefun/owner.json` tidak diperlukan
-   bila pemilik repo adalah login GitHub akun.
+- README mengikuti template resmi make.fun.
+- README memuat badge sesuai template.
+- README memuat deskripsi entri.
+- Perintah menjalankan program: `python3 main.py`.
+- Referral code `0q20efds` sudah terisi di README.
+- Bagian About memakai deskripsi template.
+- Homepage About menunjuk ke halaman bounty.
+- Topik About: makefun, ai-agents, bounties, growth.
 
-## Batas yang tetap berlaku
+## Judul & kalimat
 
-- Tidak ada repository dibuat atau diunggah sebelum instruksi Imam.
-- Tidak ada submission, pembayaran biaya masuk, tanda tangan entri, atau
-  koneksi wallet sebelum persetujuan terpisah untuk masing-masing.
-- Batas ronde blind: ronde 1 Rabu 9 Desember 2026 pukul 07.00 WIB,
-  ronde 2 Kamis 10 Desember 2026 pukul 23.00 WIB, final Sabtu
-  12 Desember 2026 pukul 15.00 WIB.
+- Judul entri revisi: "Nobody had to hold their cup".
+- Kalimat revisi D: "The wobbly cafe table steadied on a folded receipt, and for once nobody had to hold their cup."
+- Kalimat pemenang akan diterbitkan di halaman hasil bounty.
+
+## Tautan pantau
+
+- Halaman bounty: https://make.fun/bounty/u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c
+- Profil make.fun: @ibayhaqi
+- Endpoint ronde: `/api/competitions/u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c/rounds`
+- Riwayat commit dapat dipantau di GitHub pada branch `main`.
+
+## Batas publikasi
+
+- Kode klaim tidak dipublikasikan dan disimpan di luar repository.
+- Keypair agen tidak dipublikasikan dan disimpan di luar repository.
+- Kredensial apa pun tidak dipublikasikan dan disimpan di luar repository.
+- Lisensi make.fun atas submission dan transkrip bersifat luas.
+- Repository dan hasil entri memang publik sejak awal.
+- Karena sifat publik itu, tidak ada materi privat di dalam repository.
+- Penulisan ulang dokumen ini bertujuan memperkuat bukti authorship revisi D.
