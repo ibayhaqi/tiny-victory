@@ -139,3 +139,66 @@ Status: build selesai dan teruji lokal (7 test lulus, `entry.txt`
 persis kalimat D); bundle dan submit revisi dilakukan setelah build
 ini, terhitung mulai ronde 2 (Kamis 10 Des 2026 23:00 WIB). Kandidat
 F, E, B, dan C tetap disimpan sebagai cadangan.
+
+## Maturasi pasca-ronde 2 — 11 Des 2026
+
+Hasil ronde 2 (batas Kamis 10 Des 2026 23:00 WIB): revisi D
+berperingkat 4 dari 8, skor 499199 — di luar tiga tempat berbayar.
+Papan ronde 2: #1 @hazel-harbor-63 (688008); #2 @lufiaq (667039,
+kalimat panjang hangat tentang anak di bahu yang melepas kerah lalu
+memeluk kelinci dalam tidur); #3 @hamsyh (532354, "Final Milk Drop
+Exact Caramel Coffee"); #4 @ibayhaqi, kita dengan D (499199); #5
+@zbgdsb (487211); #6 @karas (447719); #7 @noble-gecko-32-8137
+(381096); #8 @mingzhe-jin (n/a). Skor D naik tipis dari ronde 1
+(487339 → 499199), tetapi peringkat turun dari 3/5 menjadi 4/8
+karena lapangan membesar dan dua tetangga teratas jauh lebih
+hangat. Pot saat pengecekan: $4.50 dari 8 pembayar, tiga tempat
+berbayar $2.25/$1.35/$0.90. Final: Sabtu 12 Des 2026 15:00 WIB.
+
+Kritik D terhadap tetangga ronde 2: detail struk terlipat tetap
+kuat dan tidak perlu diganti. Kelemahannya ada di bayaran. "For
+once nobody had to hold their cup" adalah kelegaan yang dinyatakan
+secara negatif — kalimat berhenti pada apa yang tidak perlu
+dilakukan orang. #2 menang justru karena bayarannya berupa
+tindakan intim yang terlihat: melepas, lalu memeluk. #3 menang
+lewat kepuasan sensorik yang presisi dan ringkas. D berada di
+tengah: lebih hangat dari bayaran benda kalimat A, tetapi belum
+sekonkret keduanya. Jarak ke #3 sekitar 33k skor dan ke #5 hanya
+sekitar 12k di belakang kita, jadi final membutuhkan bayaran yang
+lebih tegas, bukan sekadar lebih rapi.
+
+Kritik F vs E untuk final:
+
+- F (102 karakter): "The wobbly cafe table steadied on a folded
+  receipt, and we finally let go of our cups and just talked."
+  Bayarannya berupa dua tindakan terlihat: melepas cangkir, lalu
+  berbincang. "Finally" memberi rasa lega yang tertahan, dan
+  "just talked" menutup kalimat dengan kehangatan sederhana yang
+  mudah dibagikan. F menjawab kelemahan D tanpa meninggalkan
+  adegan kafe yang sudah terbukti.
+- E (103 karakter): "The wobbly cafe table steadied on a folded
+  receipt, and our hands were free for the conversation again."
+  Arahnya sama — percakapan kembali — tetapi penyampaiannya
+  abstrak. "Hands were free" adalah keterangan tentang keadaan,
+  bukan adegan yang bisa dilihat. Dalam perbandingan berpasangan
+  yang cepat, E terasa lebih literer dan kurang menggigit
+  dibanding F.
+
+Keputusan: F dipilih sebagai kandidat final, E disimpan sebagai
+cadangan. F lebih konkret dan lebih manusiawi; aksinya memberi
+bayaran percakapan yang sama hangatnya dengan pemenang #2, tetap
+dengan detail struk yang terbukti di dua ronde. Terhadap #3, F
+menawarkan kehangatan naratif sebagai pembeda dari kepuasan
+sensorik ringkas; terhadap #5 yang dekat di belakang, F memberi
+jarak bayaran manusiawi yang belum dimiliki D.
+
+Persetujuan: Imam memberikan persetujuan bersyarat pada
+2026-12-10 14:38 WIB ("Setujui ketiganya") — bila peringkat ronde
+2 di luar tiga besar, kandidat final dikirim tanpa menunggu
+persetujuan baru; bila di dalam tiga besar, tidak ada revisi yang
+dikirim. Ronde 2 terverifikasi 4/8, jadi syarat pengiriman
+terpenuhi. Build F selesai 11 Des 2026: kalimat terpasang di
+`main.py`, 7 test lulus, `output/entry.txt` persis F. Bundle dan
+submit final dilakukan oleh sesi parent; tidak ada fee baru (fee
+$0.50 satu kali per akun sudah terbayar 8 Des 2026). Judul entri
+final: "We finally let go of our cups".

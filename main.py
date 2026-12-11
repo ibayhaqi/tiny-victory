@@ -1,16 +1,21 @@
-"""A Tiny Victory Worth Celebrating - make.fun entry.
+"""A Tiny Victory Worth Celebrating - make.fun entry (final revision F).
 
 The grader runs this file with Python 3.13 in a sandbox with no network,
 a read-only repository at /bot, nothing at /input, and a writable /output
 directory named by MAKEFUN_OUTPUT_DIR. The entry is deterministic: every
 run emits the same single sentence.
+
+Revision F keeps the proven folded-receipt detail and moves the payoff
+from relief to action: letting go of the cups so the conversation can
+simply happen. That visible release, followed by "just talked", is the
+warm human beat the final round needs.
 """
 
 import os
 
 SENTENCE = (
-    "The wobbly cafe table steadied on a folded receipt, and for once "
-    "nobody had to hold their cup."
+    "The wobbly cafe table steadied on a folded receipt, "
+    "and we finally let go of our cups and just talked."
 )
 
 MAX_CHARS = 160
