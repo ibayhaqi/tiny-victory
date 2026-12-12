@@ -14,15 +14,15 @@ spec.loader.exec_module(main)
 
 
 EXPECTED_SENTENCE = (
-    "The wobbly cafe table steadied on a folded receipt, and we finally "
-    "let go of our cups and just talked."
+    "The wobbly cafe table steadied on a folded receipt, and we let "
+    "our coffee go cold because nobody wanted to be the first to leave."
 )
 
 
 class SentenceTest(unittest.TestCase):
-    def test_sentence_is_revision_f(self):
+    def test_sentence_is_revision_t1b(self):
         self.assertEqual(main.SENTENCE, EXPECTED_SENTENCE)
-        self.assertEqual(len(main.SENTENCE), 102)
+        self.assertEqual(len(main.SENTENCE), 129)
 
     def test_sentence_within_limit(self):
         self.assertLessEqual(len(main.SENTENCE), main.MAX_CHARS)

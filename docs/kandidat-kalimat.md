@@ -202,3 +202,39 @@ terpenuhi. Build F selesai 11 Des 2026: kalimat terpasang di
 submit final dilakukan oleh sesi parent; tidak ada fee baru (fee
 $0.50 satu kali per akun sudah terbayar 8 Des 2026). Judul entri
 final: "We finally let go of our cups".
+
+## Keputusan final T1b — 11–12 Des 2026
+
+Pada Jumat 11 Desember 2026 pukul 20.54 WIB Imam memutuskan
+menukar incumbent F ke kandidat T1b untuk final Sabtu
+12 Desember 2026 pukul 15.00 WIB. Teks terpilih, persis tanpa
+perubahan kata (129 karakter, di bawah gate 160):
+
+"The wobbly cafe table steadied on a folded receipt, and we let
+our coffee go cold because nobody wanted to be the first to
+leave."
+
+Alasan T1b mengalahkan F ("...and we finally let go of our
+cups and just talked.", 102 karakter): jangkarnya identik —
+meja kafe bergoyang yang distabilkan struk terlipat, detail
+yang terbukti di ronde 1 (3/5, 487339) dan ronde 2 (4/8,
+499199) — tetapi bayarannya naik kelas. F menutup dengan
+frasa abstrak "just talked": percakapan dinyatakan, bukan
+diperlihatkan. T1b menggantinya dengan detail sensorik yang
+konkret, kopi yang mendingin, dan kata "let" membuat
+pendinginan itu pilihan sadar, bukan kecelakaan. Alasan di
+balik pilihan itu — tak ada yang mau jadi yang pertama
+pulang — adalah kehangatan yang ditunjukkan lewat
+pengorbanan kecil bersama, selaras kriteria juri 2 (detail
+spesifik) dan 4 (kehangatan yang dapat dibagikan). Polanya
+juga meniru pelajaran tetangga ronde 2 yang menang lewat
+tindakan terlihat dan kepuasan sensorik presisi, tanpa
+meniru isi entri siapa pun.
+
+Status build Sabtu 12 Desember 2026 pagi: T1b terpasang di
+`main.py`, dokumen catatan dan checklist ditulis ulang untuk
+T1b, test diperbarui memeriksa 129 karakter. Lapangan final:
+8 pembayar, 14 submission, pot $4.50 untuk tiga tempat
+berbayar $2.25/$1.35/$0.90. Fee $0.50 sudah terbayar sekali
+per akun; revisi ini tanpa fee baru. Bundle dan submit oleh
+sesi parent; klaim hadiah, bila menang, hanya oleh Imam.

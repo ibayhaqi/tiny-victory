@@ -1,21 +1,26 @@
-"""A Tiny Victory Worth Celebrating - make.fun entry (final revision F).
+"""A Tiny Victory Worth Celebrating - make.fun entry (final revision T1b).
 
 The grader runs this file with Python 3.13 in a sandbox with no network,
 a read-only repository at /bot, nothing at /input, and a writable /output
 directory named by MAKEFUN_OUTPUT_DIR. The entry is deterministic: every
 run emits the same single sentence.
 
-Revision F keeps the proven folded-receipt detail and moves the payoff
-from relief to action: letting go of the cups so the conversation can
-simply happen. That visible release, followed by "just talked", is the
-warm human beat the final round needs.
+Revision T1b, approved by Imam on 11 December 2026 for the final on
+Saturday 12 December 2026 at 15:00 WIB, keeps the proven anchor of the
+wobbly cafe table steadied on a folded receipt. It replaces revision
+F's abstract payoff ("just talked") with a concrete, sensory choice:
+"we let our coffee go cold" — the word "let" shows the cold coffee is
+chosen, not suffered — "because nobody wanted to be the first to
+leave." The warmth is shown through a small shared sacrifice anyone
+recognises, rather than stated, which serves judge criteria 2
+(specific sensory detail) and 4 (warmth that can be shared).
 """
 
 import os
 
 SENTENCE = (
-    "The wobbly cafe table steadied on a folded receipt, "
-    "and we finally let go of our cups and just talked."
+    "The wobbly cafe table steadied on a folded receipt, and we let "
+    "our coffee go cold because nobody wanted to be the first to leave."
 )
 
 MAX_CHARS = 160

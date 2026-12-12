@@ -1,4 +1,4 @@
-# Publikasi — Tiny Victory (Revisi Final F)
+# Publikasi — Tiny Victory (Revisi Final T1b)
 
 Dokumen ini mencatat bagaimana entri "A Tiny Victory Worth
 Celebrating" dipublikasikan dan dipantau pada revisi finalnya.
@@ -22,7 +22,8 @@ boleh tinggal di dalam repo.
 - Repository dibuat pada 7 Desember 2026, sesudah bounty dibuka,
   sehingga syarat `repo_created_after_open` terpenuhi.
 - Riwayat commit di branch `main` menunjukkan perjalanan entri
-  secara terbuka: kalimat A, revisi D, lalu revisi final F.
+  secara terbuka: kalimat A, revisi D, revisi F, lalu revisi
+  final T1b.
 
 ## README & About
 
@@ -40,16 +41,23 @@ boleh tinggal di dalam repo.
 
 ## Judul & kalimat final
 
-- Judul entri final: "We finally let go of our cups".
-- Kalimat revisi final F (102 karakter):
+- Judul entri final: "Nobody wanted to be the first to leave".
+- Kalimat revisi final T1b (129 karakter), keputusan final
+  Imam 11 Desember 2026 pukul 20.54 WIB:
 
   "The wobbly cafe table steadied on a folded receipt, and we
-  finally let go of our cups and just talked."
+  let our coffee go cold because nobody wanted to be the
+  first to leave."
 
-- Judul mengambil frasa pelepasan dari kalimatnya sendiri,
-  karena tindakan melepas cangkir adalah momen kemenangan
-  kecilnya: meja berhenti goyah, tangan bebas, percakapan
-  berjalan.
+- Judul mengambil alasan penutup kalimatnya sendiri, karena
+  kopi yang sengaja dibiarkan dingin demi tidak pulang
+  duluan adalah momen kemenangan kecilnya: meja berhenti
+  goyah, dan kebersamaan menang atas kopi hangat.
+- Kalimat incumbent sebelumnya adalah revisi F, "The wobbly
+  cafe table steadied on a folded receipt, and we finally
+  let go of our cups and just talked.", yang ditukar ke T1b
+  karena bayaran "just talked" terlalu abstrak dibanding
+  detail sensorik kopi dingin yang dipilih sadar.
 - Kalimat aktif sebelumnya adalah revisi D, "The wobbly cafe
   table steadied on a folded receipt, and for once nobody had
   to hold their cup.", yang berperingkat 4 dari 8 pada ronde 2
@@ -65,7 +73,7 @@ boleh tinggal di dalam repo.
 - Endpoint ronde: `/api/competitions/u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c/rounds`
 - Repository: https://github.com/ibayhaqi/tiny-victory
 - Riwayat commit dapat dipantau di GitHub pada branch `main`,
-  termasuk commit revisi final F.
+  termasuk commit revisi final T1b.
 - Hasil tiap ronde — peringkat dan skor — dapat diperiksa lewat
   endpoint ronde di atas tanpa perlu masuk ke akun mana pun.
 
@@ -87,7 +95,8 @@ boleh tinggal di dalam repo.
 - Karena sifat publik itu, materi privat tidak memiliki tempat
   di repository: bila sebuah catatan mengandung kode klaim atau
   kredensial, catatan itu tinggal di luar repo.
-- Penulisan ulang dokumen ini pada 11 Desember 2026 adalah
-  bagian dari build revisi final F; isinya memperbarui judul,
+- Pembaruan dokumen ini pada 12 Desember 2026 adalah bagian
+  dari build revisi final T1b; isinya memperbarui judul,
   kalimat, dan status publikasi agar sesuai dengan entri yang
-  akan terhitung untuk final.
+  akan terhitung untuk final Sabtu 12 Desember 2026 pukul
+  15.00 WIB.
